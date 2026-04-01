@@ -1,0 +1,2 @@
+UPDATE charities SET category = 'Youth Sports', upcoming_events = 'Annual Regional Cup - May 10th' WHERE id = 1;
+UPDATE charities SET category = 'Medical', upcoming_events = 'Golf Marathon - June 20th' WHERE id = 2;

@@ -1,0 +1,1 @@
+ALTER TABLE winners MODIFY status ENUM('pending', 'paid', 'rejected') DEFAULT 'pending';
